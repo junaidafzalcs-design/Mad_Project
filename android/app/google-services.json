@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625327585056",
+    "project_id": "foodapplaiba",
+    "storage_bucket": "foodapplaiba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625327585056:android:7fefef55f0c1043d2b8945",
+        "android_client_info": {
+          "package_name": "com.example.laiba_food_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVhaKkee_Kh4GTWRrLsdLAg9a9BjUW5Ts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
